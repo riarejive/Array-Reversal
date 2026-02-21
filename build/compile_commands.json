@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/Owner/Documents/Array-Reversal/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=gnu++17 -o CMakeFiles\\main.dir\\main.cpp.obj -c C:\\Users\\Owner\\Documents\\Array-Reversal\\main.cpp",
+  "file": "C:/Users/Owner/Documents/Array-Reversal/main.cpp",
+  "output": "CMakeFiles/main.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Owner/Documents/Array-Reversal/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=gnu++17 -o CMakeFiles\\test.dir\\test.cpp.obj -c C:\\Users\\Owner\\Documents\\Array-Reversal\\test.cpp",
+  "file": "C:/Users/Owner/Documents/Array-Reversal/test.cpp",
+  "output": "CMakeFiles/test.dir/test.cpp.obj"
+}
+]

@@ -1,0 +1,4 @@
+C:/Users/Owner/Documents/Array-Reversal/build/CMakeFiles/main.dir
+C:/Users/Owner/Documents/Array-Reversal/build/CMakeFiles/test.dir
+C:/Users/Owner/Documents/Array-Reversal/build/CMakeFiles/edit_cache.dir
+C:/Users/Owner/Documents/Array-Reversal/build/CMakeFiles/rebuild_cache.dir
